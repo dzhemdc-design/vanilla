@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dzhem’s Vanilla TierList</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .tierlist {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .tier {
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .tier h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .rank-title {
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.8;
+      margin: 6px 0;
+    }
+
+    .container {
+      min-height: 20px;
+    }
+
+    .person {
+      padding: 6px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .ht {
+      background: #60a5fa;
+      color: #020617;
+    }
+
+    .lt {
+      background: #2563eb;
+      color: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Dzhem’s Vanilla TierList</h1>
+
+<div class="tierlist">
+  <div class="tier" data-tier="1"><h2>Tier 1</h2><div class="rank-title">HT</div><div class="container ht-c"></div><div class="rank-title">LT</div><div class="container lt-c"></div></div>
+  <div class="tier" data-tier="2"><h2>Tier 2</h2><div class="rank-title">HT</div><div class="container ht-c"></div><div class="rank-title">LT</div><div class="container lt-c"></div></div>
+  <div class="tier" data-tier="3"><h2>Tier 3</h2><div class="rank-title">HT</div><div class="container ht-c"></div><div class="rank-title">LT</div><div class="container lt-c"></div></div>
+  <div class="tier" data-tier="4"><h2>Tier 4</h2><div class="rank-title">HT</div><div class="container ht-c"></div><div class="rank-title">LT</div><div class="container lt-c"></div></div>
+  <div class="tier" data-tier="5"><h2>Tier 5</h2><div class="rank-title">HT</div><div class="container ht-c"></div><div class="rank-title">LT</div><div class="container lt-c"></div></div>
+</div>
+
+<<script>
+const results = [
+    {"member":1123343543973462026,"region":"EU","username":"dzhem_my","prev_rank":"HT5","earned_rank":"LT3"},
+    {"member":1123343543973462026,"region":"EU","username":"dzhem_my","prev_rank":"HT1","earned_rank":"HT4"},
+    {"member":1321477002670243871,"region":"EU","username":"24one","prev_rank":"LT3","earned_rank":"HT3"},
+    {"member":1093588994958299236,"region":"EU","username":"Tottim","prev_rank":"n/a","earned_rank":"LT5"},
+    {"member":1075821891987722281,"region":"EU","username":"MeisterYT","prev_rank":"n/a","earned_rank":"HT5"},
+    {"member":1345050754226061413,"region":"EU","username":"n7k2","prev_rank":"N/A","earned_rank":"HT5"},
+    {"member":1398265263346159726,"region":"EU","username":"Just_tonkata","prev_rank":"N/A","earned_rank":"HT5"},
+    {"member":1228806577264529418,"region":"EU","username":"Din_fula_hora","prev_rank":"N/A","earned_rank":"HT4"},
+    {"member":1368968666850398323,"region":"EU","username":"kaiden6644","prev_rank":"N/A","earned_rank":"HT5"},
+    {"member":1123343543973462026,"region":"EU","username":"dzhem_my","prev_rank":"lt1","earned_rank":"HT5"},
+    {"member":1228806577264529418,"region":"EU","username":"BrakWOo","prev_rank":"n/a","earned_rank":"LT3"},
+    {"member":1123343543973462026,"region":"EU","username":"dzhem_my","prev_rank":"HT5","earned_rank":"LT3"},
+    {"member":1220226898886393879,"region":"EU","username":"Vlyublyonnyi","prev_rank":"n/a","earned_rank":"LT4"},
+    {"member":1309635298317041816,"region":"EU","username":"_Kingtheqt","prev_rank":"n/a","earned_rank":"HT4"},
+    {"member":1348306247753142282,"region":"EU","username":"Jst1nboot","prev_rank":"n/a","earned_rank":"LT4"},
+    {"member":1365321560205824040,"region":"EU","username":"xFrankCastleXx","prev_rank":"n/a","earned_rank":"HT5"},
+    {"member":1398265263346159726,"region":"EU","username":"Just_Tonkata","prev_rank":"n/a","earned_rank":"LT4"},
+    {"member":1398265263346159726,"region":"EU","username":"Just_Tonkata","prev_rank":"HT5","earned_rank":"LT4"},
+    {"member":754353619318603820,"region":"EU","username":"Lynxmcq","prev_rank":"n/a","earned_rank":"LT3"},
+    {"member":1358873499950911548,"region":"EU","username":"samix1977","prev_rank":"n/a","earned_rank":"HT5"},
+    {"member":1409527464748646406,"region":"EU","username":"KirkHitter","prev_rank":"n/a","earned_rank":"HT4"},
+    {"member":1423248274587914331,"region":"EU","username":"Uagi","prev_rank":"n/a","earned_rank":"HT5"},
+    {"member":1345050754226061413,"region":"EU","username":"n7k2","prev_rank":"HT5","earned_rank":"LT4"},
+    {"member":832633376883212296,"region":"EU","username":"Liomexx","prev_rank":"n/a","earned_rank":"HT4"},
+    {"member":972104313885310986,"region":"EU","username":"Q3oN","prev_rank":"n/a","earned_rank":"LT4"},
+    {"member":1272508556075335721,"region":"EU","username":"Patata332","prev_rank":"n/a","earned_rank":"LT4"},
+    {"member":1123343543973462026,"region":"EU","username":"OmniRax","prev_rank":"LT3","earned_rank":"HT3"},
+    {"member":1321442106442514552,"region":"EU","username":"23one","prev_rank":"n/a","earned_rank":"HT5"},
+    {"member":1321477002670243871,"region":"EU","username":"24one","prev_rank":"HT3","earned_rank":"LT3"}
+];
+
+
+// Nur den letzten Eintrag pro Username nutzen
+const latestRanks = {};
+results.forEach(r => { latestRanks[r.username] = r.earned_rank; });
+
+for (const [username, rank] of Object.entries(latestRanks)) {
+    const tierNum = rank.match(/\d/)[0];
+    const type = rank.startsWith("HT") ? "ht" : "lt";
+
+    const tier = document.querySelector(`.tier[data-tier='${tierNum}']`);
+    const container = tier.querySelector(`.${type}-c`);
+
+    const div = document.createElement("div");
+    div.className = `person ${type}`;
+    div.textContent = username;
+
+    container.appendChild(div);
+}
+</script>
+
+</body>
+</html>
